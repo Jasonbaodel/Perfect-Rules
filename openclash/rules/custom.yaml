@@ -1,2 +1,9 @@
 payload:
-  - DOMAIN-KEYWORD,av01
+  - DOMAIN-KEYWORD,tiktok,🎶 TikTok
+  - DOMAIN-KEYWORD,tik-tok,🎶 TikTok
+  - RULE-SET,amazon,🛒 国外电商
+  - IP-CIDR,133.18.207.114/32,🌐 RDP开关,no-resolve
+  - SRC-IP-CIDR,192.161.99.1/32,DIRECT,no-resolve
+  - DOMAIN-KEYWORD,av01,🛒 国外电商
+  - DOMAIN-KEYWORD,mercadolibre,🎯 全球直连
+  - DOMAIN-KEYWORD,mercadopago,🎯 全球直连
