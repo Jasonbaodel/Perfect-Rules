@@ -30,7 +30,7 @@ payload:
   - DOMAIN-SUFFIX,alexafund.cn
   - DOMAIN-SUFFIX,alexafund.com.cn
   - DOMAIN-SUFFIX,amaaozn.com
-  - DOMAIN-SUFFIX,amazon
+  - DOMAIN-SUFFIX,amazon.cn
   - DOMAIN-SUFFIX,amazon-adsystem.com
   - DOMAIN-SUFFIX,amazon-fashions.com
   - DOMAIN-SUFFIX,amazon-jp-recruiting.com
@@ -194,6 +194,7 @@ payload:
   - DOMAIN-SUFFIX,yamaxun.com
   - DOMAIN-SUFFIX,z.cn
   - DOMAIN-SUFFIX,zappos
+  - DOMAIN-KEYWORD,amazon
   - DOMAIN-KEYWORD,avoddashs
   - IP-CIDR,13.32.0.0/15
   - IP-CIDR,13.35.0.0/17
